@@ -86,11 +86,11 @@ arrays/
 ## 📈 Progress Tracker
 
 | Platform      | Solved |
-| ------------- | ------ |
+| ------------- |--------|
 | LeetCode      | 0      |
-| GeeksforGeeks | 0      |
-| HackerRank    | 0      |
-| Total         | 0      |
+| GeeksforGeeks | 4      |
+| HackerRank    | 13     |
+| Total         | 17     |
 
 > This table will be updated as new problems are solved.
 
