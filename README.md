@@ -89,8 +89,8 @@ arrays/
 | ------------- |--------|
 | LeetCode      | 0      |
 | GeeksforGeeks | 4      |
-| HackerRank    | 13     |
-| Total         | 17     |
+| HackerRank    | 21     |
+| Total         | 25     |
 
 > This table will be updated as new problems are solved.
 
